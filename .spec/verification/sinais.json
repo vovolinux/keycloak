@@ -1,0 +1,554 @@
+{
+  "schema": 1,
+  "sinais": {
+    "REVISAO_IMPACTO_PENDENTE::implantador-keycloak::.spec\\features\\implantador-keycloak\\governance.json": {
+      "codigo": "REVISAO_IMPACTO_PENDENTE",
+      "feature": "implantador-keycloak",
+      "ref": ".spec\\features\\implantador-keycloak\\governance.json",
+      "ocorrencias": 3,
+      "primeiraVez": "2026-12-16T18:27:30.093Z",
+      "ultimaVez": "2026-12-16T18:31:48.846Z",
+      "gitRev": null
+    },
+    "ARQUIVO_INEXISTENTE::implantador-keycloak::T-001": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "implantador-keycloak",
+      "ref": "T-001",
+      "ocorrencias": 91,
+      "primeiraVez": "2026-12-16T18:27:30.113Z",
+      "ultimaVez": "2026-12-16T18:35:15.109Z",
+      "gitRev": null
+    },
+    "ARQUIVO_INEXISTENTE::implantador-keycloak::T-002": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "implantador-keycloak",
+      "ref": "T-002",
+      "ocorrencias": 56,
+      "primeiraVez": "2026-12-16T18:27:30.113Z",
+      "ultimaVez": "2026-12-16T18:35:15.109Z",
+      "gitRev": null
+    },
+    "ARQUIVO_INEXISTENTE::implantador-keycloak::T-003": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "implantador-keycloak",
+      "ref": "T-003",
+      "ocorrencias": 42,
+      "primeiraVez": "2026-12-16T18:27:30.113Z",
+      "ultimaVez": "2026-12-16T18:35:15.109Z",
+      "gitRev": null
+    },
+    "ARQUIVO_INEXISTENTE::implantador-keycloak::T-004": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "implantador-keycloak",
+      "ref": "T-004",
+      "ocorrencias": 28,
+      "primeiraVez": "2026-12-16T18:27:30.113Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "ARQUIVO_INEXISTENTE::implantador-keycloak::T-005": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "implantador-keycloak",
+      "ref": "T-005",
+      "ocorrencias": 21,
+      "primeiraVez": "2026-12-16T18:27:30.113Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "ARQUIVO_INEXISTENTE::implantador-keycloak::T-006": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "implantador-keycloak",
+      "ref": "T-006",
+      "ocorrencias": 98,
+      "primeiraVez": "2026-12-16T18:27:30.113Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "ARQUIVO_INEXISTENTE::implantador-keycloak::T-007": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "implantador-keycloak",
+      "ref": "T-007",
+      "ocorrencias": 70,
+      "primeiraVez": "2026-12-16T18:27:30.114Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "ARQUIVO_INEXISTENTE::implantador-keycloak::T-008": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "implantador-keycloak",
+      "ref": "T-008",
+      "ocorrencias": 63,
+      "primeiraVez": "2026-12-16T18:27:30.114Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "ARQUIVO_INEXISTENTE::implantador-keycloak::T-009": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "implantador-keycloak",
+      "ref": "T-009",
+      "ocorrencias": 42,
+      "primeiraVez": "2026-12-16T18:27:30.114Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "ARQUIVO_INEXISTENTE::implantador-keycloak::T-010": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "implantador-keycloak",
+      "ref": "T-010",
+      "ocorrencias": 28,
+      "primeiraVez": "2026-12-16T18:27:30.114Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "ARQUIVO_INEXISTENTE::implantador-keycloak::T-011": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "implantador-keycloak",
+      "ref": "T-011",
+      "ocorrencias": 28,
+      "primeiraVez": "2026-12-16T18:27:30.114Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "ARQUIVO_INEXISTENTE::implantador-keycloak::T-012": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "implantador-keycloak",
+      "ref": "T-012",
+      "ocorrencias": 91,
+      "primeiraVez": "2026-12-16T18:27:30.114Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "ARQUIVO_INEXISTENTE::implantador-keycloak::T-013": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "implantador-keycloak",
+      "ref": "T-013",
+      "ocorrencias": 63,
+      "primeiraVez": "2026-12-16T18:27:30.114Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "ARQUIVO_INEXISTENTE::implantador-keycloak::T-014": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "implantador-keycloak",
+      "ref": "T-014",
+      "ocorrencias": 49,
+      "primeiraVez": "2026-12-16T18:27:30.114Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-001": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-001",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.114Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-002": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-002",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.114Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-003": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-003",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.114Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-004": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-004",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.114Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-005": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-005",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.114Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-006": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-006",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.114Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-007": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-007",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-008": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-008",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-009": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-009",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-010": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-010",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-011": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-011",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-012": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-012",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-013": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-013",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-014": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-014",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-015": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-015",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-016": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-016",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-017": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-017",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-018": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-018",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-019": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-019",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-020": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-020",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-021": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-021",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-022": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-022",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-023": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-023",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-024": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-024",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-025": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-025",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-026": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-026",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-027": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-027",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-028": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-028",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-029": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-029",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-030": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-030",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-031": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-031",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-032": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-032",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-033": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-033",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-034": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-034",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-035": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-035",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-036": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-036",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-037": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-037",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-038": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-038",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.115Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-039": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-039",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.116Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-040": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-040",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.116Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-041": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-041",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.116Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-042": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-042",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.116Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-043": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-043",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.116Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-044": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-044",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.116Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "AC_SEM_PROVA::implantador-keycloak::AC-045": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "implantador-keycloak",
+      "ref": "AC-045",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.116Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    },
+    "GLOB_SEM_ARQUIVOS::—::P-002": {
+      "codigo": "GLOB_SEM_ARQUIVOS",
+      "feature": "—",
+      "ref": "P-002",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T18:27:30.116Z",
+      "ultimaVez": "2026-12-16T18:35:15.110Z",
+      "gitRev": null
+    }
+  }
+}

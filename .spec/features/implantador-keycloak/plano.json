@@ -1,0 +1,516 @@
+{
+  "version": 2,
+  "engine": ".claude/skills/onp-spec-driven/scripts/onp-spec.mjs",
+  "config": {
+    "maxParalelas": 3,
+    "model": null,
+    "esforco": "medium",
+    "permissionMode": "acceptEdits",
+    "allowedTools": null,
+    "sandbox": "workspace-write",
+    "quotaCommand": null,
+    "modelsCommand": null,
+    "notifications": {
+      "enabled": false,
+      "command": null
+    },
+    "quota": {
+      "thresholdPercent": 5,
+      "pollIntervalMs": 60000
+    }
+  },
+  "testCommand": "node scripts/dev/rodar-testes.mjs pytest",
+  "runId": "keycloak-implantador-keycloak-mxqgwvxr-fef6d4fe",
+  "feature": "implantador-keycloak",
+  "agent": "claude",
+  "modo": "paralelo",
+  "paralelizar": null,
+  "modeloForcado": null,
+  "esforcoForcado": null,
+  "geradoEm": "2026-12-16 18:32",
+  "createdAt": "2026-12-16T18:32:36.018Z",
+  "branchTrabalho": "spec/implantador-keycloak",
+  "baseDir": ".spec/features/implantador-keycloak",
+  "artifactDir": ".spec/features/implantador-keycloak",
+  "specDir": ".spec",
+  "repoName": "keycloak",
+  "logsDir": "../onp-worktrees/keycloak-implantador-keycloak-logs",
+  "ondas": [
+    [
+      "faixa-1",
+      "faixa-2",
+      "faixa-3"
+    ],
+    [
+      "faixa-4",
+      "faixa-5",
+      "faixa-6"
+    ],
+    [
+      "faixa-7",
+      "faixa-8",
+      "faixa-9"
+    ],
+    [
+      "faixa-10",
+      "faixa-11",
+      "faixa-12"
+    ],
+    [
+      "faixa-13",
+      "faixa-14"
+    ]
+  ],
+  "faixas": [
+    {
+      "id": "faixa-1",
+      "branch": "spec/implantador-keycloak-faixa-1-ec80113d8826",
+      "worktree": "../onp-worktrees/keycloak-implantador-keycloak-faixa-1-ec80113d8826",
+      "tarefas": [
+        {
+          "id": "T-001",
+          "titulo": "Fundação do projeto e gate pytest+TAP",
+          "modelo": null,
+          "esforco": "medium",
+          "arquivos": [
+            "pyproject.toml",
+            "requirements.in",
+            "requirements.lock",
+            "requirements-dev.in",
+            "requirements-dev.lock",
+            "src/keycloak_implantador/__init__.py",
+            "src/keycloak_implantador/provedores/__init__.py",
+            "src/keycloak_implantador/ops/__init__.py",
+            "tests/conftest.py",
+            "tests/test_piloto_tap.py",
+            "tests/test_spec_implantador_keycloak.py",
+            "scripts/dev/rodar-testes.mjs",
+            "onpspec.config.json",
+            ".gitignore",
+            "LICENSE"
+          ],
+          "refs": [
+            "US-001"
+          ],
+          "prompt": "Você executa UMA tarefa da feature \"implantador-keycloak\" (fluxo onp-spec, spec-anchored).\nLeia primeiro: .spec/features/implantador-keycloak/spec.md, .spec/features/implantador-keycloak/tasks.md e .spec/constituicao.md.\n\nSua tarefa (somente ela):\nT-001 — \"Fundação do projeto e gate pytest+TAP\"\n  critérios/refs: US-001\n  arquivos permitidos (e seus testes): pyproject.toml, requirements.in, requirements.lock, requirements-dev.in, requirements-dev.lock, src/keycloak_implantador/__init__.py, src/keycloak_implantador/provedores/__init__.py, src/keycloak_implantador/ops/__init__.py, tests/conftest.py, tests/test_piloto_tap.py, tests/test_spec_implantador_keycloak.py, scripts/dev/rodar-testes.mjs, onpspec.config.json, .gitignore, LICENSE\n  mensagem de commit: \"T-001 implantador-keycloak: Fundação do projeto e gate pytest+TAP\"\n\nRegras inegociáveis:\n- Todo critério de aceite referenciado vira teste com @spec:AC-xxx no título.\n- NUNCA enfraqueça, pule (skip/todo) ou apague um teste para passar — teste pulado não é prova e o audit acusa.\n- Rode os testes localmente com `node scripts/dev/rodar-testes.mjs pytest` até passarem.\n- NÃO edite tasks.md, NÃO rode onp-spec verify/audit e NÃO toque em outras tarefas — o orquestrador cuida disso.\n- Specs, PRDs, ADRs, TDDs e documentos existentes são somente leitura. Nunca reformate, migre ou sobrescreva esses arquivos; mudanças de requisito exigem uma proposta separada e resposta do cliente.\n- Leia PRD, ADR, design.md e research.md quando existirem; pare e solicite decisão nativa se houver conflito de domínio/requisito/decisão. Nunca decida conflitos em headless.\n- Ao retomar após limite, inspecione git diff/log e continue o trabalho parcial sem repetir operações já concluídas.\n- Ao final de CADA tarefa: `git add` só no que você tocou e um commit próprio."
+        }
+      ]
+    },
+    {
+      "id": "faixa-2",
+      "branch": "spec/implantador-keycloak-faixa-2-ec80113d8826",
+      "worktree": "../onp-worktrees/keycloak-implantador-keycloak-faixa-2-ec80113d8826",
+      "tarefas": [
+        {
+          "id": "T-002",
+          "titulo": "Scripts de entrada, menu e install",
+          "modelo": null,
+          "esforco": "medium",
+          "arquivos": [
+            "keycloak-implantador",
+            "keycloak-implantador.ps1",
+            "keycloak-implantador.cmd",
+            "src/keycloak_implantador/__main__.py",
+            "src/keycloak_implantador/menu.py",
+            "src/keycloak_implantador/prereqs.py",
+            "tests/unit/test_entradas.py",
+            "tests/unit/test_prereqs.py"
+          ],
+          "refs": [
+            "US-001",
+            "AC-001",
+            "AC-002",
+            "AC-003"
+          ],
+          "prompt": "Você executa UMA tarefa da feature \"implantador-keycloak\" (fluxo onp-spec, spec-anchored).\nLeia primeiro: .spec/features/implantador-keycloak/spec.md, .spec/features/implantador-keycloak/tasks.md e .spec/constituicao.md.\n\nSua tarefa (somente ela):\nT-002 — \"Scripts de entrada, menu e install\"\n  critérios/refs: AC-001 (Máquina com pré-requisitos fica pronta para uso), AC-002 (Pré-requisito ausente só é instalado com confirmação), AC-003 (Linux, WSL e Windows nativo abrem o mesmo menu guiado)\n  arquivos permitidos (e seus testes): keycloak-implantador, keycloak-implantador.ps1, keycloak-implantador.cmd, src/keycloak_implantador/__main__.py, src/keycloak_implantador/menu.py, src/keycloak_implantador/prereqs.py, tests/unit/test_entradas.py, tests/unit/test_prereqs.py\n  mensagem de commit: \"T-002 implantador-keycloak: Scripts de entrada, menu e install\"\n\nRegras inegociáveis:\n- Todo critério de aceite referenciado vira teste com @spec:AC-xxx no título.\n- NUNCA enfraqueça, pule (skip/todo) ou apague um teste para passar — teste pulado não é prova e o audit acusa.\n- Rode os testes localmente com `node scripts/dev/rodar-testes.mjs pytest` até passarem.\n- NÃO edite tasks.md, NÃO rode onp-spec verify/audit e NÃO toque em outras tarefas — o orquestrador cuida disso.\n- Specs, PRDs, ADRs, TDDs e documentos existentes são somente leitura. Nunca reformate, migre ou sobrescreva esses arquivos; mudanças de requisito exigem uma proposta separada e resposta do cliente.\n- Leia PRD, ADR, design.md e research.md quando existirem; pare e solicite decisão nativa se houver conflito de domínio/requisito/decisão. Nunca decida conflitos em headless.\n- Ao retomar após limite, inspecione git diff/log e continue o trabalho parcial sem repetir operações já concluídas.\n- Ao final de CADA tarefa: `git add` só no que você tocou e um commit próprio."
+        }
+      ]
+    },
+    {
+      "id": "faixa-3",
+      "branch": "spec/implantador-keycloak-faixa-3-ec80113d8826",
+      "worktree": "../onp-worktrees/keycloak-implantador-keycloak-faixa-3-ec80113d8826",
+      "tarefas": [
+        {
+          "id": "T-003",
+          "titulo": "Modelo da implantação, validações e geração de senhas",
+          "modelo": null,
+          "esforco": "medium",
+          "arquivos": [
+            "src/keycloak_implantador/modelo.py",
+            "src/keycloak_implantador/validacao.py",
+            "src/keycloak_implantador/segredos.py",
+            "tests/unit/test_modelo.py",
+            "tests/unit/test_validacao.py",
+            "tests/unit/test_segredos.py"
+          ],
+          "refs": [
+            "US-002",
+            "AC-005",
+            "AC-006",
+            "AC-007"
+          ],
+          "prompt": "Você executa UMA tarefa da feature \"implantador-keycloak\" (fluxo onp-spec, spec-anchored).\nLeia primeiro: .spec/features/implantador-keycloak/spec.md, .spec/features/implantador-keycloak/tasks.md e .spec/constituicao.md.\n\nSua tarefa (somente ela):\nT-003 — \"Modelo da implantação, validações e geração de senhas\"\n  critérios/refs: AC-005 (Resposta inválida é recusada com explicação e a pergunta se repete), AC-006 (Nenhuma senha é perguntada: todas são geradas fortes), AC-007 (Dev e Prod no mesmo servidor são recusados)\n  arquivos permitidos (e seus testes): src/keycloak_implantador/modelo.py, src/keycloak_implantador/validacao.py, src/keycloak_implantador/segredos.py, tests/unit/test_modelo.py, tests/unit/test_validacao.py, tests/unit/test_segredos.py\n  mensagem de commit: \"T-003 implantador-keycloak: Modelo da implantação, validações e geração de senhas\"\n\nRegras inegociáveis:\n- Todo critério de aceite referenciado vira teste com @spec:AC-xxx no título.\n- NUNCA enfraqueça, pule (skip/todo) ou apague um teste para passar — teste pulado não é prova e o audit acusa.\n- Rode os testes localmente com `node scripts/dev/rodar-testes.mjs pytest` até passarem.\n- NÃO edite tasks.md, NÃO rode onp-spec verify/audit e NÃO toque em outras tarefas — o orquestrador cuida disso.\n- Specs, PRDs, ADRs, TDDs e documentos existentes são somente leitura. Nunca reformate, migre ou sobrescreva esses arquivos; mudanças de requisito exigem uma proposta separada e resposta do cliente.\n- Leia PRD, ADR, design.md e research.md quando existirem; pare e solicite decisão nativa se houver conflito de domínio/requisito/decisão. Nunca decida conflitos em headless.\n- Ao retomar após limite, inspecione git diff/log e continue o trabalho parcial sem repetir operações já concluídas.\n- Ao final de CADA tarefa: `git add` só no que você tocou e um commit próprio."
+        }
+      ]
+    },
+    {
+      "id": "faixa-4",
+      "branch": "spec/implantador-keycloak-faixa-4-ec80113d8826",
+      "worktree": "../onp-worktrees/keycloak-implantador-keycloak-faixa-4-ec80113d8826",
+      "tarefas": [
+        {
+          "id": "T-004",
+          "titulo": "Questionário por ambiente e guia do Google",
+          "modelo": null,
+          "esforco": "medium",
+          "arquivos": [
+            "src/keycloak_implantador/questionario.py",
+            "src/keycloak_implantador/google.py",
+            "tests/unit/test_questionario.py",
+            "tests/unit/test_google.py"
+          ],
+          "refs": [
+            "US-002",
+            "AC-004",
+            "AC-008",
+            "AC-009"
+          ],
+          "prompt": "Você executa UMA tarefa da feature \"implantador-keycloak\" (fluxo onp-spec, spec-anchored).\nLeia primeiro: .spec/features/implantador-keycloak/spec.md, .spec/features/implantador-keycloak/tasks.md e .spec/constituicao.md.\n\nSua tarefa (somente ela):\nT-004 — \"Questionário por ambiente e guia do Google\"\n  critérios/refs: AC-004 (Questionário coleta todos os dados de cada ambiente), AC-008 (Guia do Google mostra exatamente o que cadastrar e pede as credenciais), AC-009 (Nenhum comando exige flags nem parâmetros)\n  arquivos permitidos (e seus testes): src/keycloak_implantador/questionario.py, src/keycloak_implantador/google.py, tests/unit/test_questionario.py, tests/unit/test_google.py\n  mensagem de commit: \"T-004 implantador-keycloak: Questionário por ambiente e guia do Google\"\n\nRegras inegociáveis:\n- Todo critério de aceite referenciado vira teste com @spec:AC-xxx no título.\n- NUNCA enfraqueça, pule (skip/todo) ou apague um teste para passar — teste pulado não é prova e o audit acusa.\n- Rode os testes localmente com `node scripts/dev/rodar-testes.mjs pytest` até passarem.\n- NÃO edite tasks.md, NÃO rode onp-spec verify/audit e NÃO toque em outras tarefas — o orquestrador cuida disso.\n- Specs, PRDs, ADRs, TDDs e documentos existentes são somente leitura. Nunca reformate, migre ou sobrescreva esses arquivos; mudanças de requisito exigem uma proposta separada e resposta do cliente.\n- Leia PRD, ADR, design.md e research.md quando existirem; pare e solicite decisão nativa se houver conflito de domínio/requisito/decisão. Nunca decida conflitos em headless.\n- Ao retomar após limite, inspecione git diff/log e continue o trabalho parcial sem repetir operações já concluídas.\n- Ao final de CADA tarefa: `git add` só no que você tocou e um commit próprio."
+        }
+      ]
+    },
+    {
+      "id": "faixa-5",
+      "branch": "spec/implantador-keycloak-faixa-5-ec80113d8826",
+      "worktree": "../onp-worktrees/keycloak-implantador-keycloak-faixa-5-ec80113d8826",
+      "tarefas": [
+        {
+          "id": "T-005",
+          "titulo": "Resolução e fixação das versões",
+          "modelo": null,
+          "esforco": "medium",
+          "arquivos": [
+            "src/keycloak_implantador/versoes.py",
+            "src/keycloak_implantador/dados/versoes_testadas.json",
+            "tests/unit/test_versoes.py"
+          ],
+          "refs": [
+            "US-003",
+            "AC-013"
+          ],
+          "prompt": "Você executa UMA tarefa da feature \"implantador-keycloak\" (fluxo onp-spec, spec-anchored).\nLeia primeiro: .spec/features/implantador-keycloak/spec.md, .spec/features/implantador-keycloak/tasks.md e .spec/constituicao.md.\n\nSua tarefa (somente ela):\nT-005 — \"Resolução e fixação das versões\"\n  critérios/refs: AC-013 (Versões fixadas: Keycloak mais recente com par exato do config-cli)\n  arquivos permitidos (e seus testes): src/keycloak_implantador/versoes.py, src/keycloak_implantador/dados/versoes_testadas.json, tests/unit/test_versoes.py\n  mensagem de commit: \"T-005 implantador-keycloak: Resolução e fixação das versões\"\n\nRegras inegociáveis:\n- Todo critério de aceite referenciado vira teste com @spec:AC-xxx no título.\n- NUNCA enfraqueça, pule (skip/todo) ou apague um teste para passar — teste pulado não é prova e o audit acusa.\n- Rode os testes localmente com `node scripts/dev/rodar-testes.mjs pytest` até passarem.\n- NÃO edite tasks.md, NÃO rode onp-spec verify/audit e NÃO toque em outras tarefas — o orquestrador cuida disso.\n- Specs, PRDs, ADRs, TDDs e documentos existentes são somente leitura. Nunca reformate, migre ou sobrescreva esses arquivos; mudanças de requisito exigem uma proposta separada e resposta do cliente.\n- Leia PRD, ADR, design.md e research.md quando existirem; pare e solicite decisão nativa se houver conflito de domínio/requisito/decisão. Nunca decida conflitos em headless.\n- Ao retomar após limite, inspecione git diff/log e continue o trabalho parcial sem repetir operações já concluídas.\n- Ao final de CADA tarefa: `git add` só no que você tocou e um commit próprio."
+        }
+      ]
+    },
+    {
+      "id": "faixa-6",
+      "branch": "spec/implantador-keycloak-faixa-6-ec80113d8826",
+      "worktree": "../onp-worktrees/keycloak-implantador-keycloak-faixa-6-ec80113d8826",
+      "tarefas": [
+        {
+          "id": "T-006",
+          "titulo": "Gerador do repositório base",
+          "modelo": null,
+          "esforco": "medium",
+          "arquivos": [
+            "src/keycloak_implantador/gerador.py",
+            "src/keycloak_implantador/templates/repo/README.md.j2",
+            "src/keycloak_implantador/templates/repo/gitignore.j2",
+            "src/keycloak_implantador/templates/repo/LICENSE.j2",
+            "src/keycloak_implantador/templates/repo/env.j2",
+            "src/keycloak_implantador/templates/repo/env-example.j2",
+            "src/keycloak_implantador/templates/repo/versoes.env.j2",
+            "src/keycloak_implantador/templates/repo/entradas/keycloak-implantador.j2",
+            "src/keycloak_implantador/templates/repo/entradas/keycloak-implantador.ps1.j2",
+            "src/keycloak_implantador/templates/repo/entradas/keycloak-implantador.cmd.j2",
+            "tests/unit/test_gerador.py",
+            "tests/unit/test_env_example.py",
+            "tests/unit/test_gitignore.py",
+            "tests/unit/test_sem_ia.py"
+          ],
+          "refs": [
+            "US-003",
+            "AC-010",
+            "AC-011",
+            "AC-012",
+            "AC-014"
+          ],
+          "prompt": "Você executa UMA tarefa da feature \"implantador-keycloak\" (fluxo onp-spec, spec-anchored).\nLeia primeiro: .spec/features/implantador-keycloak/spec.md, .spec/features/implantador-keycloak/tasks.md e .spec/constituicao.md.\n\nSua tarefa (somente ela):\nT-006 — \"Gerador do repositório base\"\n  critérios/refs: AC-010 (Repositório gerado vem completo e com os branches main e dev), AC-011 (Toda variável do `.env` está explicada no `.env-example`, sem segredos), AC-012 (Arquivos `.env` e segredos nunca entram no git), AC-014 (Nenhum prompt ou arquivo de IA nos artefatos entregues)\n  arquivos permitidos (e seus testes): src/keycloak_implantador/gerador.py, src/keycloak_implantador/templates/repo/README.md.j2, src/keycloak_implantador/templates/repo/gitignore.j2, src/keycloak_implantador/templates/repo/LICENSE.j2, src/keycloak_implantador/templates/repo/env.j2, src/keycloak_implantador/templates/repo/env-example.j2, src/keycloak_implantador/templates/repo/versoes.env.j2, src/keycloak_implantador/templates/repo/entradas/keycloak-implantador.j2, src/keycloak_implantador/templates/repo/entradas/keycloak-implantador.ps1.j2, src/keycloak_implantador/templates/repo/entradas/keycloak-implantador.cmd.j2, tests/unit/test_gerador.py, tests/unit/test_env_example.py, tests/unit/test_gitignore.py, tests/unit/test_sem_ia.py\n  mensagem de commit: \"T-006 implantador-keycloak: Gerador do repositório base\"\n\nRegras inegociáveis:\n- Todo critério de aceite referenciado vira teste com @spec:AC-xxx no título.\n- NUNCA enfraqueça, pule (skip/todo) ou apague um teste para passar — teste pulado não é prova e o audit acusa.\n- Rode os testes localmente com `node scripts/dev/rodar-testes.mjs pytest` até passarem.\n- NÃO edite tasks.md, NÃO rode onp-spec verify/audit e NÃO toque em outras tarefas — o orquestrador cuida disso.\n- Specs, PRDs, ADRs, TDDs e documentos existentes são somente leitura. Nunca reformate, migre ou sobrescreva esses arquivos; mudanças de requisito exigem uma proposta separada e resposta do cliente.\n- Leia PRD, ADR, design.md e research.md quando existirem; pare e solicite decisão nativa se houver conflito de domínio/requisito/decisão. Nunca decida conflitos em headless.\n- Ao retomar após limite, inspecione git diff/log e continue o trabalho parcial sem repetir operações já concluídas.\n- Ao final de CADA tarefa: `git add` só no que você tocou e um commit próprio."
+        }
+      ]
+    },
+    {
+      "id": "faixa-7",
+      "branch": "spec/implantador-keycloak-faixa-7-ec80113d8826",
+      "worktree": "../onp-worktrees/keycloak-implantador-keycloak-faixa-7-ec80113d8826",
+      "tarefas": [
+        {
+          "id": "T-007",
+          "titulo": "Keycloak, proxy, renderizador de realms e admin permanente",
+          "modelo": null,
+          "esforco": "medium",
+          "arquivos": [
+            "src/keycloak_implantador/templates/repo/deploy/compose.yml.j2",
+            "src/keycloak_implantador/templates/repo/deploy/compose.caddy.yml.j2",
+            "src/keycloak_implantador/templates/repo/deploy/Caddyfile.j2",
+            "src/keycloak_implantador/templates/repo/deploy/keycloak/Dockerfile.j2",
+            "src/keycloak_implantador/templates/repo/deploy/renderizador/renderizar_realms.py",
+            "src/keycloak_implantador/templates/repo/deploy/proxy-existente/nginx.conf.exemplo.j2",
+            "src/keycloak_implantador/templates/repo/server/admin-permanente.sh",
+            "tests/unit/test_renderizador.py",
+            "tests/unit/test_compose.py",
+            "tests/unit/test_proxy.py"
+          ],
+          "refs": [
+            "US-004",
+            "US-005",
+            "AC-015",
+            "AC-018",
+            "AC-019",
+            "AC-020",
+            "AC-021"
+          ],
+          "prompt": "Você executa UMA tarefa da feature \"implantador-keycloak\" (fluxo onp-spec, spec-anchored).\nLeia primeiro: .spec/features/implantador-keycloak/spec.md, .spec/features/implantador-keycloak/tasks.md e .spec/constituicao.md.\n\nSua tarefa (somente ela):\nT-007 — \"Keycloak, proxy, renderizador de realms e admin permanente\"\n  critérios/refs: AC-015 (Realm é aplicado só com o Google como meio de entrada), AC-018 (A página de login leva direto ao Google, sem formulário de senha), AC-019 (Clients, papéis e grupos são aplicados e reaplicar não duplica), AC-020 (Admin permanente entra e o temporário deixa de existir), AC-021 (Console só abre no domínio admin)\n  arquivos permitidos (e seus testes): src/keycloak_implantador/templates/repo/deploy/compose.yml.j2, src/keycloak_implantador/templates/repo/deploy/compose.caddy.yml.j2, src/keycloak_implantador/templates/repo/deploy/Caddyfile.j2, src/keycloak_implantador/templates/repo/deploy/keycloak/Dockerfile.j2, src/keycloak_implantador/templates/repo/deploy/renderizador/renderizar_realms.py, src/keycloak_implantador/templates/repo/deploy/proxy-existente/nginx.conf.exemplo.j2, src/keycloak_implantador/templates/repo/server/admin-permanente.sh, tests/unit/test_renderizador.py, tests/unit/test_compose.py, tests/unit/test_proxy.py\n  mensagem de commit: \"T-007 implantador-keycloak: Keycloak, proxy, renderizador de realms e admin permanente\"\n\nRegras inegociáveis:\n- Todo critério de aceite referenciado vira teste com @spec:AC-xxx no título.\n- NUNCA enfraqueça, pule (skip/todo) ou apague um teste para passar — teste pulado não é prova e o audit acusa.\n- Rode os testes localmente com `node scripts/dev/rodar-testes.mjs pytest` até passarem.\n- NÃO edite tasks.md, NÃO rode onp-spec verify/audit e NÃO toque em outras tarefas — o orquestrador cuida disso.\n- Specs, PRDs, ADRs, TDDs e documentos existentes são somente leitura. Nunca reformate, migre ou sobrescreva esses arquivos; mudanças de requisito exigem uma proposta separada e resposta do cliente.\n- Leia PRD, ADR, design.md e research.md quando existirem; pare e solicite decisão nativa se houver conflito de domínio/requisito/decisão. Nunca decida conflitos em headless.\n- Ao retomar após limite, inspecione git diff/log e continue o trabalho parcial sem repetir operações já concluídas.\n- Ao final de CADA tarefa: `git add` só no que você tocou e um commit próprio."
+        }
+      ]
+    },
+    {
+      "id": "faixa-8",
+      "branch": "spec/implantador-keycloak-faixa-8-ec80113d8826",
+      "worktree": "../onp-worktrees/keycloak-implantador-keycloak-faixa-8-ec80113d8826",
+      "tarefas": [
+        {
+          "id": "T-008",
+          "titulo": "Scripts de servidor, deploy e webhook de Dev",
+          "modelo": null,
+          "esforco": "medium",
+          "arquivos": [
+            "src/keycloak_implantador/templates/repo/server/deploy.sh",
+            "src/keycloak_implantador/templates/repo/server/entrada-deploy.sh",
+            "src/keycloak_implantador/templates/repo/server/backup.sh",
+            "src/keycloak_implantador/templates/repo/server/restaurar.sh",
+            "src/keycloak_implantador/templates/repo/server/webhook/hooks.json.j2",
+            "src/keycloak_implantador/templates/repo/server/webhook/keycloak-implantador-webhook.service.j2",
+            "tests/shell/test_deploy.py",
+            "tests/shell/test_entrada_deploy.py",
+            "tests/shell/test_webhook_regras.py"
+          ],
+          "refs": [
+            "US-008",
+            "US-009",
+            "AC-030",
+            "AC-031",
+            "AC-033",
+            "AC-034",
+            "AC-035",
+            "AC-036"
+          ],
+          "prompt": "Você executa UMA tarefa da feature \"implantador-keycloak\" (fluxo onp-spec, spec-anchored).\nLeia primeiro: .spec/features/implantador-keycloak/spec.md, .spec/features/implantador-keycloak/tasks.md e .spec/constituicao.md.\n\nSua tarefa (somente ela):\nT-008 — \"Scripts de servidor, deploy e webhook de Dev\"\n  critérios/refs: AC-030 (Push assinado em dev recria os containers com o código novo), AC-031 (Aviso sem assinatura válida ou de outro branch não reimplanta), AC-033 (A chave do pipeline só consegue executar o deploy), AC-034 (Deploy de Prod recria só o que mudou e faz backup antes de trocar a versão), AC-035 (Dois deploys ao mesmo tempo não se sobrepõem), AC-036 (Deploy com falha mostra onde falhou, sem segredos)\n  arquivos permitidos (e seus testes): src/keycloak_implantador/templates/repo/server/deploy.sh, src/keycloak_implantador/templates/repo/server/entrada-deploy.sh, src/keycloak_implantador/templates/repo/server/backup.sh, src/keycloak_implantador/templates/repo/server/restaurar.sh, src/keycloak_implantador/templates/repo/server/webhook/hooks.json.j2, src/keycloak_implantador/templates/repo/server/webhook/keycloak-implantador-webhook.service.j2, tests/shell/test_deploy.py, tests/shell/test_entrada_deploy.py, tests/shell/test_webhook_regras.py\n  mensagem de commit: \"T-008 implantador-keycloak: Scripts de servidor, deploy e webhook de Dev\"\n\nRegras inegociáveis:\n- Todo critério de aceite referenciado vira teste com @spec:AC-xxx no título.\n- NUNCA enfraqueça, pule (skip/todo) ou apague um teste para passar — teste pulado não é prova e o audit acusa.\n- Rode os testes localmente com `node scripts/dev/rodar-testes.mjs pytest` até passarem.\n- NÃO edite tasks.md, NÃO rode onp-spec verify/audit e NÃO toque em outras tarefas — o orquestrador cuida disso.\n- Specs, PRDs, ADRs, TDDs e documentos existentes são somente leitura. Nunca reformate, migre ou sobrescreva esses arquivos; mudanças de requisito exigem uma proposta separada e resposta do cliente.\n- Leia PRD, ADR, design.md e research.md quando existirem; pare e solicite decisão nativa se houver conflito de domínio/requisito/decisão. Nunca decida conflitos em headless.\n- Ao retomar após limite, inspecione git diff/log e continue o trabalho parcial sem repetir operações já concluídas.\n- Ao final de CADA tarefa: `git add` só no que você tocou e um commit próprio."
+        }
+      ]
+    },
+    {
+      "id": "faixa-9",
+      "branch": "spec/implantador-keycloak-faixa-9-ec80113d8826",
+      "worktree": "../onp-worktrees/keycloak-implantador-keycloak-faixa-9-ec80113d8826",
+      "tarefas": [
+        {
+          "id": "T-009",
+          "titulo": "Preparação dos servidores por SSH",
+          "modelo": null,
+          "esforco": "medium",
+          "arquivos": [
+            "src/keycloak_implantador/chaves.py",
+            "src/keycloak_implantador/remoto.py",
+            "src/keycloak_implantador/dns.py",
+            "tests/unit/test_chaves.py",
+            "tests/unit/test_remoto.py",
+            "tests/unit/test_dns.py"
+          ],
+          "refs": [
+            "US-006",
+            "AC-022",
+            "AC-023",
+            "AC-024",
+            "AC-025",
+            "AC-026"
+          ],
+          "prompt": "Você executa UMA tarefa da feature \"implantador-keycloak\" (fluxo onp-spec, spec-anchored).\nLeia primeiro: .spec/features/implantador-keycloak/spec.md, .spec/features/implantador-keycloak/tasks.md e .spec/constituicao.md.\n\nSua tarefa (somente ela):\nT-009 — \"Preparação dos servidores por SSH\"\n  critérios/refs: AC-022 (Chave SSH existente ou nova, com a senha usada uma única vez), AC-023 (Docker ausente só é instalado com confirmação), AC-024 (Firewall ativo é liberado só com confirmação e nunca desligado), AC-025 (`.env` e vault chegam ao servidor protegidos e sem aparecer na tela), AC-026 (DNS: registros mostrados e resolução verificada antes de seguir)\n  arquivos permitidos (e seus testes): src/keycloak_implantador/chaves.py, src/keycloak_implantador/remoto.py, src/keycloak_implantador/dns.py, tests/unit/test_chaves.py, tests/unit/test_remoto.py, tests/unit/test_dns.py\n  mensagem de commit: \"T-009 implantador-keycloak: Preparação dos servidores por SSH\"\n\nRegras inegociáveis:\n- Todo critério de aceite referenciado vira teste com @spec:AC-xxx no título.\n- NUNCA enfraqueça, pule (skip/todo) ou apague um teste para passar — teste pulado não é prova e o audit acusa.\n- Rode os testes localmente com `node scripts/dev/rodar-testes.mjs pytest` até passarem.\n- NÃO edite tasks.md, NÃO rode onp-spec verify/audit e NÃO toque em outras tarefas — o orquestrador cuida disso.\n- Specs, PRDs, ADRs, TDDs e documentos existentes são somente leitura. Nunca reformate, migre ou sobrescreva esses arquivos; mudanças de requisito exigem uma proposta separada e resposta do cliente.\n- Leia PRD, ADR, design.md e research.md quando existirem; pare e solicite decisão nativa se houver conflito de domínio/requisito/decisão. Nunca decida conflitos em headless.\n- Ao retomar após limite, inspecione git diff/log e continue o trabalho parcial sem repetir operações já concluídas.\n- Ao final de CADA tarefa: `git add` só no que você tocou e um commit próprio."
+        }
+      ]
+    },
+    {
+      "id": "faixa-10",
+      "branch": "spec/implantador-keycloak-faixa-10-ec80113d8826",
+      "worktree": "../onp-worktrees/keycloak-implantador-keycloak-faixa-10-ec80113d8826",
+      "tarefas": [
+        {
+          "id": "T-010",
+          "titulo": "create-repo no GitHub e pipeline do GitHub Actions",
+          "modelo": null,
+          "esforco": "medium",
+          "arquivos": [
+            "src/keycloak_implantador/provedores/github.py",
+            "src/keycloak_implantador/templates/repo/ci/github/keycloak.yml.j2",
+            "tests/contrato/test_github.py",
+            "tests/unit/test_ci_github.py"
+          ],
+          "refs": [
+            "US-007",
+            "US-009",
+            "AC-027",
+            "AC-032"
+          ],
+          "prompt": "Você executa UMA tarefa da feature \"implantador-keycloak\" (fluxo onp-spec, spec-anchored).\nLeia primeiro: .spec/features/implantador-keycloak/spec.md, .spec/features/implantador-keycloak/tasks.md e .spec/constituicao.md.\n\nSua tarefa (somente ela):\nT-010 — \"create-repo no GitHub e pipeline do GitHub Actions\"\n  critérios/refs: AC-027 (GitHub (github.com e Enterprise Server) fica configurado), AC-032 (Pipeline implanta no merge em main e só valida em PR/MR)\n  arquivos permitidos (e seus testes): src/keycloak_implantador/provedores/github.py, src/keycloak_implantador/templates/repo/ci/github/keycloak.yml.j2, tests/contrato/test_github.py, tests/unit/test_ci_github.py\n  mensagem de commit: \"T-010 implantador-keycloak: create-repo no GitHub e pipeline do GitHub Actions\"\n\nRegras inegociáveis:\n- Todo critério de aceite referenciado vira teste com @spec:AC-xxx no título.\n- NUNCA enfraqueça, pule (skip/todo) ou apague um teste para passar — teste pulado não é prova e o audit acusa.\n- Rode os testes localmente com `node scripts/dev/rodar-testes.mjs pytest` até passarem.\n- NÃO edite tasks.md, NÃO rode onp-spec verify/audit e NÃO toque em outras tarefas — o orquestrador cuida disso.\n- Specs, PRDs, ADRs, TDDs e documentos existentes são somente leitura. Nunca reformate, migre ou sobrescreva esses arquivos; mudanças de requisito exigem uma proposta separada e resposta do cliente.\n- Leia PRD, ADR, design.md e research.md quando existirem; pare e solicite decisão nativa se houver conflito de domínio/requisito/decisão. Nunca decida conflitos em headless.\n- Ao retomar após limite, inspecione git diff/log e continue o trabalho parcial sem repetir operações já concluídas.\n- Ao final de CADA tarefa: `git add` só no que você tocou e um commit próprio."
+        }
+      ]
+    },
+    {
+      "id": "faixa-11",
+      "branch": "spec/implantador-keycloak-faixa-11-ec80113d8826",
+      "worktree": "../onp-worktrees/keycloak-implantador-keycloak-faixa-11-ec80113d8826",
+      "tarefas": [
+        {
+          "id": "T-011",
+          "titulo": "create-repo no GitLab e pipeline do GitLab CI",
+          "modelo": null,
+          "esforco": "medium",
+          "arquivos": [
+            "src/keycloak_implantador/provedores/gitlab.py",
+            "src/keycloak_implantador/templates/repo/ci/gitlab/gitlab-ci.yml.j2",
+            "tests/contrato/test_gitlab.py",
+            "tests/unit/test_ci_gitlab.py"
+          ],
+          "refs": [
+            "US-007",
+            "US-009",
+            "AC-028",
+            "AC-032"
+          ],
+          "prompt": "Você executa UMA tarefa da feature \"implantador-keycloak\" (fluxo onp-spec, spec-anchored).\nLeia primeiro: .spec/features/implantador-keycloak/spec.md, .spec/features/implantador-keycloak/tasks.md e .spec/constituicao.md.\n\nSua tarefa (somente ela):\nT-011 — \"create-repo no GitLab e pipeline do GitLab CI\"\n  critérios/refs: AC-028 (GitLab (gitlab.com e self-hosted) fica configurado), AC-032 (Pipeline implanta no merge em main e só valida em PR/MR)\n  arquivos permitidos (e seus testes): src/keycloak_implantador/provedores/gitlab.py, src/keycloak_implantador/templates/repo/ci/gitlab/gitlab-ci.yml.j2, tests/contrato/test_gitlab.py, tests/unit/test_ci_gitlab.py\n  mensagem de commit: \"T-011 implantador-keycloak: create-repo no GitLab e pipeline do GitLab CI\"\n\nRegras inegociáveis:\n- Todo critério de aceite referenciado vira teste com @spec:AC-xxx no título.\n- NUNCA enfraqueça, pule (skip/todo) ou apague um teste para passar — teste pulado não é prova e o audit acusa.\n- Rode os testes localmente com `node scripts/dev/rodar-testes.mjs pytest` até passarem.\n- NÃO edite tasks.md, NÃO rode onp-spec verify/audit e NÃO toque em outras tarefas — o orquestrador cuida disso.\n- Specs, PRDs, ADRs, TDDs e documentos existentes são somente leitura. Nunca reformate, migre ou sobrescreva esses arquivos; mudanças de requisito exigem uma proposta separada e resposta do cliente.\n- Leia PRD, ADR, design.md e research.md quando existirem; pare e solicite decisão nativa se houver conflito de domínio/requisito/decisão. Nunca decida conflitos em headless.\n- Ao retomar após limite, inspecione git diff/log e continue o trabalho parcial sem repetir operações já concluídas.\n- Ao final de CADA tarefa: `git add` só no que você tocou e um commit próprio."
+        }
+      ]
+    },
+    {
+      "id": "faixa-12",
+      "branch": "spec/implantador-keycloak-faixa-12-ec80113d8826",
+      "worktree": "../onp-worktrees/keycloak-implantador-keycloak-faixa-12-ec80113d8826",
+      "tarefas": [
+        {
+          "id": "T-012",
+          "titulo": "Menu de operação do repositório gerado",
+          "modelo": null,
+          "esforco": "medium",
+          "arquivos": [
+            "src/keycloak_implantador/ops/menu.py",
+            "src/keycloak_implantador/ops/editar.py",
+            "src/keycloak_implantador/ops/recuperar_env.py",
+            "src/keycloak_implantador/ops/nova_feature.py",
+            "src/keycloak_implantador/ops/atualizar_versao.py",
+            "src/keycloak_implantador/ops/backup.py",
+            "src/keycloak_implantador/ops/rotacionar.py",
+            "src/keycloak_implantador/ops/remover.py",
+            "tests/unit/test_ops_editar.py",
+            "tests/unit/test_ops_git.py",
+            "tests/unit/test_ops_backup.py",
+            "tests/unit/test_ops_rotacionar.py",
+            "tests/unit/test_ops_remover.py"
+          ],
+          "refs": [
+            "US-010",
+            "AC-037",
+            "AC-038",
+            "AC-039",
+            "AC-040",
+            "AC-041",
+            "AC-042",
+            "AC-043"
+          ],
+          "prompt": "Você executa UMA tarefa da feature \"implantador-keycloak\" (fluxo onp-spec, spec-anchored).\nLeia primeiro: .spec/features/implantador-keycloak/spec.md, .spec/features/implantador-keycloak/tasks.md e .spec/constituicao.md.\n\nSua tarefa (somente ela):\nT-012 — \"Menu de operação do repositório gerado\"\n  critérios/refs: AC-037 (Atualizar versão abre um branch feature com o novo par de versões), AC-038 (Backup gera dump datado e restore exige confirmação digitada), AC-039 (Rotacionar senhas troca tudo e o ambiente continua funcionando), AC-040 (Remover ambiente só apaga dados com confirmação digitada), AC-041 (Editar configuração atualiza o servidor e desabilita quem saiu), AC-042 (Nova feature cria o branch a partir de dev), AC-043 (Recuperar `.env` num clone novo)\n  arquivos permitidos (e seus testes): src/keycloak_implantador/ops/menu.py, src/keycloak_implantador/ops/editar.py, src/keycloak_implantador/ops/recuperar_env.py, src/keycloak_implantador/ops/nova_feature.py, src/keycloak_implantador/ops/atualizar_versao.py, src/keycloak_implantador/ops/backup.py, src/keycloak_implantador/ops/rotacionar.py, src/keycloak_implantador/ops/remover.py, tests/unit/test_ops_editar.py, tests/unit/test_ops_git.py, tests/unit/test_ops_backup.py, tests/unit/test_ops_rotacionar.py, tests/unit/test_ops_remover.py\n  mensagem de commit: \"T-012 implantador-keycloak: Menu de operação do repositório gerado\"\n\nRegras inegociáveis:\n- Todo critério de aceite referenciado vira teste com @spec:AC-xxx no título.\n- NUNCA enfraqueça, pule (skip/todo) ou apague um teste para passar — teste pulado não é prova e o audit acusa.\n- Rode os testes localmente com `node scripts/dev/rodar-testes.mjs pytest` até passarem.\n- NÃO edite tasks.md, NÃO rode onp-spec verify/audit e NÃO toque em outras tarefas — o orquestrador cuida disso.\n- Specs, PRDs, ADRs, TDDs e documentos existentes são somente leitura. Nunca reformate, migre ou sobrescreva esses arquivos; mudanças de requisito exigem uma proposta separada e resposta do cliente.\n- Leia PRD, ADR, design.md e research.md quando existirem; pare e solicite decisão nativa se houver conflito de domínio/requisito/decisão. Nunca decida conflitos em headless.\n- Ao retomar após limite, inspecione git diff/log e continue o trabalho parcial sem repetir operações já concluídas.\n- Ao final de CADA tarefa: `git add` só no que você tocou e um commit próprio."
+        }
+      ]
+    },
+    {
+      "id": "faixa-13",
+      "branch": "spec/implantador-keycloak-faixa-13-ec80113d8826",
+      "worktree": "../onp-worktrees/keycloak-implantador-keycloak-faixa-13-ec80113d8826",
+      "tarefas": [
+        {
+          "id": "T-013",
+          "titulo": "Testes de integração com Docker",
+          "modelo": null,
+          "esforco": "medium",
+          "arquivos": [
+            "tests/integracao/conftest.py",
+            "tests/integracao/test_realm_google.py",
+            "tests/integracao/test_admin_console.py",
+            "tests/integracao/test_preparar_servidor.py",
+            "tests/integracao/test_webhook_dev.py",
+            "tests/integracao/test_operacoes.py",
+            "tests/integracao/test_entradas_instalacao.py",
+            "tests/integracao/fixtures/provedor-falso-realm.json",
+            "tests/integracao/fixtures/sshd/Dockerfile"
+          ],
+          "refs": [
+            "US-004",
+            "US-005",
+            "US-006",
+            "US-008",
+            "AC-001",
+            "AC-003",
+            "AC-015",
+            "AC-016",
+            "AC-017",
+            "AC-018",
+            "AC-019",
+            "AC-020",
+            "AC-021",
+            "AC-025",
+            "AC-030",
+            "AC-031",
+            "AC-038",
+            "AC-039",
+            "AC-040",
+            "AC-041"
+          ],
+          "prompt": "Você executa UMA tarefa da feature \"implantador-keycloak\" (fluxo onp-spec, spec-anchored).\nLeia primeiro: .spec/features/implantador-keycloak/spec.md, .spec/features/implantador-keycloak/tasks.md e .spec/constituicao.md.\n\nSua tarefa (somente ela):\nT-013 — \"Testes de integração com Docker\"\n  critérios/refs: AC-001 (Máquina com pré-requisitos fica pronta para uso), AC-003 (Linux, WSL e Windows nativo abrem o mesmo menu guiado), AC-015 (Realm é aplicado só com o Google como meio de entrada), AC-016 (Pessoa pré-cadastrada entra e recebe seus papéis e grupos), AC-017 (E-mail não cadastrado é recusado), AC-018 (A página de login leva direto ao Google, sem formulário de senha), AC-019 (Clients, papéis e grupos são aplicados e reaplicar não duplica), AC-020 (Admin permanente entra e o temporário deixa de existir), AC-021 (Console só abre no domínio admin), AC-025 (`.env` e vault chegam ao servidor protegidos e sem aparecer na tela), AC-030 (Push assinado em dev recria os containers com o código novo), AC-031 (Aviso sem assinatura válida ou de outro branch não reimplanta), AC-038 (Backup gera dump datado e restore exige confirmação digitada), AC-039 (Rotacionar senhas troca tudo e o ambiente continua funcionando), AC-040 (Remover ambiente só apaga dados com confirmação digitada), AC-041 (Editar configuração atualiza o servidor e desabilita quem saiu)\n  arquivos permitidos (e seus testes): tests/integracao/conftest.py, tests/integracao/test_realm_google.py, tests/integracao/test_admin_console.py, tests/integracao/test_preparar_servidor.py, tests/integracao/test_webhook_dev.py, tests/integracao/test_operacoes.py, tests/integracao/test_entradas_instalacao.py, tests/integracao/fixtures/provedor-falso-realm.json, tests/integracao/fixtures/sshd/Dockerfile\n  mensagem de commit: \"T-013 implantador-keycloak: Testes de integração com Docker\"\n\nRegras inegociáveis:\n- Todo critério de aceite referenciado vira teste com @spec:AC-xxx no título.\n- NUNCA enfraqueça, pule (skip/todo) ou apague um teste para passar — teste pulado não é prova e o audit acusa.\n- Rode os testes localmente com `node scripts/dev/rodar-testes.mjs pytest` até passarem.\n- NÃO edite tasks.md, NÃO rode onp-spec verify/audit e NÃO toque em outras tarefas — o orquestrador cuida disso.\n- Specs, PRDs, ADRs, TDDs e documentos existentes são somente leitura. Nunca reformate, migre ou sobrescreva esses arquivos; mudanças de requisito exigem uma proposta separada e resposta do cliente.\n- Leia PRD, ADR, design.md e research.md quando existirem; pare e solicite decisão nativa se houver conflito de domínio/requisito/decisão. Nunca decida conflitos em headless.\n- Ao retomar após limite, inspecione git diff/log e continue o trabalho parcial sem repetir operações já concluídas.\n- Ao final de CADA tarefa: `git add` só no que você tocou e um commit próprio."
+        }
+      ]
+    },
+    {
+      "id": "faixa-14",
+      "branch": "spec/implantador-keycloak-faixa-14-ec80113d8826",
+      "worktree": "../onp-worktrees/keycloak-implantador-keycloak-faixa-14-ec80113d8826",
+      "tarefas": [
+        {
+          "id": "T-014",
+          "titulo": "READMEs, resumo de integração e princípios finais",
+          "modelo": null,
+          "esforco": "medium",
+          "arquivos": [
+            "README.md",
+            "src/keycloak_implantador/status.py",
+            "tests/unit/test_readme.py",
+            "tests/unit/test_status.py",
+            "tests/unit/test_sem_flags.py",
+            "tests/unit/test_tokens.py",
+            "tests/unit/test_segredos_em_log.py"
+          ],
+          "refs": [
+            "US-011",
+            "AC-009",
+            "AC-029",
+            "AC-044",
+            "AC-045"
+          ],
+          "prompt": "Você executa UMA tarefa da feature \"implantador-keycloak\" (fluxo onp-spec, spec-anchored).\nLeia primeiro: .spec/features/implantador-keycloak/spec.md, .spec/features/implantador-keycloak/tasks.md e .spec/constituicao.md.\n\nSua tarefa (somente ela):\nT-014 — \"READMEs, resumo de integração e princípios finais\"\n  critérios/refs: AC-009 (Nenhum comando exige flags nem parâmetros), AC-029 (Tokens do provedor nunca são gravados), AC-044 (README indica os scripts e o que cada um faz, sem mandar digitar comandos), AC-045 (Resumo de integração por realm e client, sem expor segredos)\n  arquivos permitidos (e seus testes): README.md, src/keycloak_implantador/status.py, tests/unit/test_readme.py, tests/unit/test_status.py, tests/unit/test_sem_flags.py, tests/unit/test_tokens.py, tests/unit/test_segredos_em_log.py\n  mensagem de commit: \"T-014 implantador-keycloak: READMEs, resumo de integração e princípios finais\"\n\nRegras inegociáveis:\n- Todo critério de aceite referenciado vira teste com @spec:AC-xxx no título.\n- NUNCA enfraqueça, pule (skip/todo) ou apague um teste para passar — teste pulado não é prova e o audit acusa.\n- Rode os testes localmente com `node scripts/dev/rodar-testes.mjs pytest` até passarem.\n- NÃO edite tasks.md, NÃO rode onp-spec verify/audit e NÃO toque em outras tarefas — o orquestrador cuida disso.\n- Specs, PRDs, ADRs, TDDs e documentos existentes são somente leitura. Nunca reformate, migre ou sobrescreva esses arquivos; mudanças de requisito exigem uma proposta separada e resposta do cliente.\n- Leia PRD, ADR, design.md e research.md quando existirem; pare e solicite decisão nativa se houver conflito de domínio/requisito/decisão. Nunca decida conflitos em headless.\n- Ao retomar após limite, inspecione git diff/log e continue o trabalho parcial sem repetir operações já concluídas.\n- Ao final de CADA tarefa: `git add` só no que você tocou e um commit próprio."
+        }
+      ]
+    }
+  ],
+  "sequenciais": [],
+  "concluidas": [],
+  "avisos": [],
+  "sourceFingerprint": "8703b91c474cd3c8c4fe77b340eeeb2158d40fabd2a5f11b79a6e945dece5c58"
+}
