@@ -1,14 +1,13 @@
 {
-  "testCommand": "node --test",
+  "testCommand": "node scripts/dev/rodar-testes.mjs pytest",
   "reporter": "tap",
   "testGlobs": [
-    "test/**",
-    "tests/**",
-    "src/**/*.test.*",
-    "src/**/*.spec.*",
-    "__tests__/**"
+    "tests/**"
   ],
   "srcGlobs": [
-    "src/**"
+    "src/**",
+    "keycloak-implantador",
+    "keycloak-implantador.ps1",
+    "keycloak-implantador.cmd"
   ]
 }

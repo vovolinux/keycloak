@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "large": true,
+  "documentationContract": "onp-docs-v1",
+  "domains": [
+    "ci-cd",
+    "configuracao-keycloak",
+    "implantacao"
+  ],
+  "clientRequest": "planejar uma implementação de keycloak para executar em container docker, contendo no readme instruções para configuração, acesso e publicação em servidores linux. Deve existir um questionário inicial para pedir todas as informações necessárias ao funcionamento do keycloak após o deploy. Inicialmente o questionário deve pedir endereço do servidor para publicação, ambiente (Produtivo ou Desenvolvimento), nome do serviço, domínio, nome do container, login e senha do admin, login e senha dos usuários de cada healm, nomes dos healms desejados. Todos esses dados que forem solicitados devem ser mantidos em arquivos .env, com arquivos .env-example comentados o que é cada variável do env. Ao final, teremos um repositório com scripst shell, python e qualquer outra linguagem, sozinha ou em conjunto com outras, e o repositório deve ser uma aplicação que colhe os dados para preparar, configurar, instruir como usar e implantar o keycloak, do início ao fim, para autenticação e autorização em projetos de qualquer finalidade. A idéia central desse repositório é automatizar a configuração e implantação de um serviço de keycloak para qualquer projeto. Para as linguagens utilizadas, preferir sempre importação de bibliotecas estáveis e seguras, usando hardcoded com código nativo puro da linguagem somente quando não existir biblioteca que já implementa o que o projeto precisar. Pergunte-me sempre em caso de dúvidas e decisões para não inferir ou calcular algo que possa ser decidido por mim. O projeto precisa ser totalmente portável, livre de prompts para AIs e ações intermediárias. comandos como install, configure, create-repo, etc devem guiar o usuário que estiver executando. O README deve indicar os scripts que fazem algo e os scripts fazerem o algo que o usuário quer, ou seja, não desejo que o usuário tenha instruções do tipo \"Execute o comando `xpto --eita` no terminal\", a não ser que não haja uma saída lógica e programática que possa ser executada por um script ou programa com perguntas. Não pretendo criar frontend inicialmente por se tratar de script para devops e desenvolvedores. Não cometa erros. Pergunte.",
+  "review": {
+    "summary": "Primeira feature do repositório: não há PRD, ADR, spec nem domínio anterior em .spec/. Foram lidos como entrada, sem alteração, os contratos de projetos do workspace: adm-imovel (auth/README.md, auth/realm/adm-imovel-realm.json, auth/scripts/configurar.sh, auth/vault/README.md), focalboard (keycloak/realm-easycodify.json) e auth-vovolinux (features separar-auth e painel-adm: PRD e ADR). O executor é genérico: não implanta, migra, lê dados nem altera arquivos, URLs, DNS, realms, bancos ou CI desses projetos; apenas reaproveita padrões (login só Google, fluxo de navegador com identity-provider-redirector, vault de arquivo para o segredo do Google, troca do admin temporário por permanente), por decisão do cliente. As regras do auth-vovolinux (console admin só pela VPN, realms separados, auth dono dos realms easycodify e adm-imovel) continuam intactas e não se aplicam aos repositórios gerados por este executor. Único contrato existente alterado: a constituição deste repositório (P-002 passa a olhar src/**/*.py; P-003 a P-006 criados), com autorização explícita do cliente. O onpspec.config.json passou de node --test para o disparador de pytest, por decisão do cliente (pytest + TAP). Reavaliação após as confirmações do cliente de 2026-12-16 (ASM-001 a ASM-008 confirmadas, Q-001 respondida, spec em pronta): nenhuma mudança de comportamento, dados, APIs ou domínios; o único conflito continua sendo a alteração autorizada da constituição. Nova reavaliação (2026-12-16): registrados modelo e esforço por tarefa (escolha do cliente \"Misto por complexidade\") e a ordem de execução por ondas no TDD §7, corrigindo as dependências de T-009 e T-012; sem mudança de comportamento, dados, APIs ou domínios.",
+    "reviewer": "Claude Code (Opus 5.5), sessão interativa de 2026-12-16, revisão semântica manual dos documentos listados",
+    "conflicts": [
+      {
+        "id": "constituicao-v1-2-0",
+        "summary": "A feature altera a constituição: P-002 troca o glob src/**/*.js por src/**/*.py e amplia o padrão; P-003 a P-006 ([DEVE]) passam a exigir testes de princípio.",
+        "rule": ".spec/constituicao.md"
+      }
+    ],
+    "fingerprint": "24aba76c684343e6c760af28112a0ea53311faec2cb69ced9878e3d94f0ba3e1",
+    "ownFingerprint": "24aba76c684343e6c760af28112a0ea53311faec2cb69ced9878e3d94f0ba3e1",
+    "reviewedAt": "2026-12-16T18:35:10.885Z",
+    "documents": [
+      ".spec/features/implantador-keycloak/prd.md",
+      ".spec/features/implantador-keycloak/adr.md",
+      ".spec/features/implantador-keycloak/design.md",
+      ".spec/features/implantador-keycloak/spec.md",
+      ".spec/features/implantador-keycloak/tasks.md",
+      ".spec/features/implantador-keycloak/research.md",
+      ".spec/constituicao.md",
+      "onpspec.config.json"
+    ]
+  },
+  "decisions": [
+    {
+      "conflictId": "constituicao-v1-2-0",
+      "choice": "prosseguir",
+      "answer": "Sim, acrescentar",
+      "source": "AskUserQuestion no Claude Code, 2026-12-16, pergunta 'A constituição do projeto (.spec/constituicao.md) só tem P-001 (prova executável) e P-002 (segredos fora do código, olhando src/**/*.js, que não existirá). Proponho acrescentar princípios verificados automaticamente. Pode alterar?'",
+      "fingerprint": "842ab401a6b3a36afdcdc6d6b2ae89860f7432cd307a77cad2c7770f67a34f04",
+      "ownFingerprint": "842ab401a6b3a36afdcdc6d6b2ae89860f7432cd307a77cad2c7770f67a34f04",
+      "conflictFingerprint": "6e0ad3ed3a52d6ed35a4d49105c1b0a3a1047ec491c6ced1cf2f01da9078de0f",
+      "answeredAt": "2026-12-16T18:28:18.754Z"
+    },
+    {
+      "conflictId": "constituicao-v1-2-0",
+      "choice": "prosseguir",
+      "answer": "Sim, acrescentar",
+      "source": "AskUserQuestion no Claude Code, 2026-12-16, pergunta 'A constituição do projeto (.spec/constituicao.md) só tem P-001 (prova executável) e P-002 (segredos fora do código, olhando src/**/*.js, que não existirá). Proponho acrescentar princípios verificados automaticamente. Pode alterar?'",
+      "fingerprint": "4cbb8e1f0a0776aefdf7d6d0a8902e823b0350bf6f24ac581288664365f1bc07",
+      "ownFingerprint": "4cbb8e1f0a0776aefdf7d6d0a8902e823b0350bf6f24ac581288664365f1bc07",
+      "conflictFingerprint": "6e0ad3ed3a52d6ed35a4d49105c1b0a3a1047ec491c6ced1cf2f01da9078de0f",
+      "answeredAt": "2026-12-16T18:32:06.866Z"
+    },
+    {
+      "conflictId": "constituicao-v1-2-0",
+      "choice": "prosseguir",
+      "answer": "Sim, acrescentar",
+      "source": "AskUserQuestion no Claude Code, 2026-12-16, pergunta 'A constituição do projeto (.spec/constituicao.md) só tem P-001 (prova executável) e P-002 (segredos fora do código, olhando src/**/*.js, que não existirá). Proponho acrescentar princípios verificados automaticamente. Pode alterar?'",
+      "fingerprint": "24aba76c684343e6c760af28112a0ea53311faec2cb69ced9878e3d94f0ba3e1",
+      "ownFingerprint": "24aba76c684343e6c760af28112a0ea53311faec2cb69ced9878e3d94f0ba3e1",
+      "conflictFingerprint": "6e0ad3ed3a52d6ed35a4d49105c1b0a3a1047ec491c6ced1cf2f01da9078de0f",
+      "answeredAt": "2026-12-16T18:35:12.789Z"
+    }
+  ]
+}
